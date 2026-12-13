@@ -13,6 +13,17 @@ ECE undergraduate at Sardar Vallabhbhai National Institute of Technology (SVNIT)
 | [Embedded robotics firmware](https://github.com/Pranav-710/Arduino) | Motor actuation, sensor interfacing and micro-ROS experiments |
 | [ROS 2 C++ examples](https://github.com/Pranav-710/Project) | Messaging, turtlesim, goal tracking and joystick control |
 
+## Robotics mini-projects
+
+| Project | Concepts |
+| --- | --- |
+| [Five-IR line follower](https://github.com/Pranav-710/Arduino/tree/main/mini-projects/line-follower) | ESP32, analog sensor thresholding, PWM and rule-based steering |
+| [Go-to-goal controller](https://github.com/Pranav-710/Project/tree/main/mini-projects/go-to-goal) | ROS 2 turtlesim, pose feedback, distance and heading error |
+| [GPS waypoint and obstacle avoidance robot](https://github.com/Pranav-710/Project/tree/main/mini-projects/waypoint-navigation) | GPS position, IMU heading and LiDAR range sensing; related source examples |
+| [Motion patterns](https://github.com/Pranav-710/Project/tree/main/mini-projects/motion-patterns) | Timed straight, square and spiral motion in ROS 2 |
+
+The repositories distinguish original source, new reference examples and work in progress.
+
 ## Experience
 
 - Technical Lead, Team Drishti — preparing for IRC 2027.
