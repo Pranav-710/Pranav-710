@@ -6,6 +6,8 @@ I'm currently the technical lead of Team Drishti for IRC 2027. Our team finished
 
 ## Projects
 
+- [2D SLAM bot](https://github.com/Pranav-710/ros2-slam-bot) — LD19 mapping with encoder odometry on ROS 2 Jazzy (in development).
+
 - [NOIR-26](https://github.com/Pranav-710/NOIR-26) — Team Drishti's IRC 2026 rover workspace.
 - [Differential drive controller](https://github.com/Pranav-710/differential-drive-controller) — ESP32, encoders, PI control and a ROS 2 joystick interface. Currently working on calibration and testing.
 - [ESP32 line follower](https://github.com/Pranav-710/esp32-line-follower) — five IR sensors and PWM-based steering.
