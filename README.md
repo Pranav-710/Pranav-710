@@ -17,10 +17,10 @@ ECE undergraduate at Sardar Vallabhbhai National Institute of Technology (SVNIT)
 
 | Project | Concepts |
 | --- | --- |
-| [Five-IR line follower](https://github.com/Pranav-710/Arduino/tree/main/mini-projects/line-follower) | ESP32, analog sensor thresholding, PWM and rule-based steering |
-| [Go-to-goal controller](https://github.com/Pranav-710/Project/tree/main/mini-projects/go-to-goal) | ROS 2 turtlesim, pose feedback, distance and heading error |
-| [GPS waypoint and obstacle avoidance robot](https://github.com/Pranav-710/Project/tree/main/mini-projects/waypoint-navigation) | GPS position, IMU heading and LiDAR range sensing; related source examples |
-| [Motion patterns](https://github.com/Pranav-710/Project/tree/main/mini-projects/motion-patterns) | Timed straight, square and spiral motion in ROS 2 |
+| [Five-IR line follower](https://github.com/Pranav-710/esp32-line-follower) | ESP32, analog sensor thresholding, PWM and rule-based steering |
+| [Go-to-goal controller](https://github.com/Pranav-710/ros2-go-to-goal) | ROS 2 turtlesim, pose feedback, distance and heading error |
+| [GPS waypoint and obstacle avoidance robot](https://github.com/Pranav-710/gps-waypoint-navigation) | GPS position, IMU heading and LiDAR range sensing; related source examples |
+| [Motion patterns](https://github.com/Pranav-710/ros2-motion-patterns) | Timed straight, square and spiral motion in ROS 2 |
 
 The repositories distinguish original source, new reference examples and work in progress.
 
