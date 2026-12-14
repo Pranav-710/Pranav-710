@@ -4,10 +4,13 @@ I'm an ECE undergraduate at SVNIT, Surat. I like working on robots, especially t
 
 I'm currently the technical lead of Team Drishti for IRC 2027. Our team finished 9th at IRC 2026, where I worked on ROS 2 subsystem integration and remote rover control.
 
+I'm also working on a faculty-guided GPS-denied drone project at SVNIT. Right now, my focus is manual flight, flight-controller setup and altitude hold before moving towards GPS-independent localization.
+
 ## Projects
 
+- **IRC 2027 — Team Drishti Rover** — leading electrical, embedded and ROS 2 system integration (ongoing).
+- [GPS-denied drone](https://github.com/Pranav-710/gps-denied-drone) — manual flight and altitude hold in progress, along with literature on visual-inertial odometry and state estimation.
 - [2D SLAM bot](https://github.com/Pranav-710/ros2-slam-bot) — LD19 mapping with encoder odometry on ROS 2 Jazzy (in development).
-
 - [NOIR-26](https://github.com/Pranav-710/NOIR-26) — Team Drishti's IRC 2026 rover workspace.
 - [Differential drive controller](https://github.com/Pranav-710/differential-drive-controller) — ESP32, encoders, PI control and a ROS 2 joystick interface. Currently working on calibration and testing.
 - [ESP32 line follower](https://github.com/Pranav-710/esp32-line-follower) — five IR sensors and PWM-based steering.
@@ -25,6 +28,6 @@ ESP32, Arduino, STM32, Raspberry Pi, motor drivers, encoders and IMUs.
 
 ## Currently learning
 
-Closed-loop motor control, wheel odometry, sensor fusion and SLAM. I'm using a two-wheel robot to understand these on real hardware.
+Closed-loop motor control, wheel odometry and 2D SLAM on my two-wheel robot. On the drone side, I'm working on manual flight and altitude hold, and studying visual-inertial odometry and sensor fusion.
 
 Interested in robotics research and engineering internships.
