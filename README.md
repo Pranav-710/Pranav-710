@@ -14,6 +14,7 @@ I'm also working on a faculty-guided GPS-denied drone project at SVNIT. Right no
 - [NOIR-26](https://github.com/Pranav-710/NOIR-26) — Team Drishti's IRC 2026 rover workspace.
 - [Differential drive controller](https://github.com/Pranav-710/differential-drive-controller) — ESP32, encoders, PI control and a ROS 2 joystick interface. Currently working on calibration and testing.
 - [ESP32 line follower](https://github.com/Pranav-710/esp32-line-follower) — five IR sensors and PWM-based steering.
+- [ESP32 ultrasonic radar](https://github.com/Pranav-710/esp32-ultrasonic-radar) — servo-driven ultrasonic scanning, polar OLED visualization and nearest-obstacle detection.
 - [Go to goal](https://github.com/Pranav-710/ros2-go-to-goal) — proportional position and heading control in turtlesim.
 - [GPS waypoint navigation](https://github.com/Pranav-710/gps-waypoint-navigation) — GPS, IMU and LiDAR sensor experiments for navigation.
 - [ROS 2 motion patterns](https://github.com/Pranav-710/ros2-motion-patterns) — straight, square and spiral motion in turtlesim.
